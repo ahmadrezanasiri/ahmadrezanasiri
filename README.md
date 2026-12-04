@@ -44,9 +44,9 @@
 | Project | Description | Tech Stack | Live Demo |
 | :--- | :--- | :--- | :--- |
 | **ClientFlow** | Full-stack SaaS Mini-CRM with Kanban boards, real-time KPIs & Auth.js | Next.js 16, PostgreSQL, Prisma, Auth.js | [Live App](https://client-flow-ond6.vercel.app) |
-| **AI Proposal Writer** | Automated freelance proposal & scope generator | Next.js, Gemini API, Tailwind CSS | [View Code](https://github.com/ahmadrezanasiri/ai-proposal-writer) |
+| **AI Proposal Writer** | Automated freelance proposal & scope generator | Next.js, Gemini API, Tailwind CSS | [Live App](https://ai-proposal-writer-eight.vercel.app/) |
 | **Invoice Builder** | Responsive invoicing tool with A4 print layout & local persistence | React, Vite, Tailwind CSS | [Live App](https://invoice-builder-ivory-tau.vercel.app) |
-| **Crypto Tracker** | Mobile-first cryptocurrency dashboard with live market data | React, Vite, REST APIs | [View Code](https://github.com/ahmadrezanasiri/crypto-tracker) |
+| **Crypto Tracker** | Mobile-first cryptocurrency dashboard with live market data | React, Vite, REST APIs | [Live App](https://crypto-tracker-woad-three.vercel.app/) |
 
 ---
 
@@ -54,3 +54,5 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmadrezanasiri&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadrezanasiri&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
